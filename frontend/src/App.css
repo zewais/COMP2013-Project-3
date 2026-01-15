@@ -25,6 +25,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  flex-direction: column;
 }
 
 .NavCart {
@@ -158,4 +159,12 @@ img {
 
 #edit-button {
   background-color: rgb(76, 43, 226);
+}
+
+
+.form-page-container{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
 }
